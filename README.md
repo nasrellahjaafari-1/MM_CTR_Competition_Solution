@@ -382,6 +382,6 @@ Le modèle entraîné génère une probabilité de clic pour chaque interaction 
 - Probabilité proche de 0 : faible probabilité prédite de clic.
 
 ---
-
+Academic project – Sequential Recommendation and Machine Learning.
 **Projet :** LSTMCTR – Prédiction du taux de clic  
 **Approche :** Embeddings multimodaux + LSTM + MLP
